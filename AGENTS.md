@@ -18,9 +18,9 @@ npm run build
 - Pro vývoj lze použít `npm run dev`; `npm run publish` je externí publikace a
   bez samostatného výslovného pokynu se nespouští.
 - Změna notifikací, cest nebo formátu snapshotu musí být ověřena proti aktuální
-  implementaci Uttero, ne jen proti historickému `CLAUDE.md`.
-- Operativní práci řídí `TASKS.md`; WIP limit je jeden.
-- Bez pokynu necommituj, nepushuj ani nepublikuj do Raycast Store.
+  implementaci Uttero, ne jen proti starší dokumentaci.
+- Operativní práci řídí `TASKS.md`; ideálně jeden rozpracovaný úkol najednou, jiný ale práci nezastavuje.
+- Commit a push podle oddílu Souhlas ve společných pravidlech. Bez pokynu nepublikuj do Raycast Store.
 
 ## Hotovo znamená
 
