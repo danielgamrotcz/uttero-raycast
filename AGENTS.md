@@ -19,7 +19,7 @@ npm run build
   bez samostatného výslovného pokynu se nespouští.
 - Změna notifikací, cest nebo formátu snapshotu musí být ověřena proti aktuální
   implementaci Uttero, ne jen proti starší dokumentaci.
-- Operativní práci řídí `TASKS.md`; ideálně jeden rozpracovaný úkol najednou, jiný ale práci nezastavuje.
+- Stav práce a další krok jsou v `STATUS.md`.
 - Commit a push podle oddílu Souhlas ve společných pravidlech. Bez pokynu nepublikuj do Raycast Store.
 
 ## Hotovo znamená
